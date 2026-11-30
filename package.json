@@ -1,0 +1,11 @@
+{
+  "name": "snyk-yarn-repro",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@ardatan/relay-compiler": "12.0.0"
+  },
+  "resolutions": {
+    "immutable": "3.8.3"
+  }
+}
